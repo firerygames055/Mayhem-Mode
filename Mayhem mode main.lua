@@ -1,6 +1,6 @@
 --- mayhem mode has loaded
 require(game.Players.LocalPlayer.PlayerGui.MainUI.Initiator.Main_Game).caption("Made by ThatOneAmethystCreature#0001",true)
-require(game.Players.LocalPlayer.PlayerGui.MainUI.Initiator.Main_Game).caption("This mode is still in development so expect bugs or some missing entities",true)
+require(game.Players.LocalPlayer.PlayerGui.MainUI.Initiator.Main_Game).caption("This mode is still in development current entities are threat, obsession, blackout, maniac eyes, stalker and twister ",true)
 
 --- wait until room has changed before running entity loops and text
 game.ReplicatedStorage.GameData.LatestRoom.Changed:Wait()
@@ -58,9 +58,7 @@ end)
 
 task.spawn(function()
     while true do
-        task.wait(math.random(150, 200))
-        s_Load("https://raw.githubusercontent.com/Jahani-john/mayhem-mode/refs/heads/main/mayhemmode-main/ObfuscatedEntities/Manic%20Eyes-obfuscated.lua")
+        task.wait(math.random(350, 500))
+        s_Load("https://pastefy.app/XE6WcVRT/raw")
     end
 end)
-
-
